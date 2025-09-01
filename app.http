@@ -1,0 +1,34 @@
+POST http://localhost:3004/signin HTTP/1.1
+content-type: application/json
+
+{
+   "email":"sam223@gmail.com",
+   "password" :"sam123",
+   "role":"dentist"
+}
+
+###
+
+POST http://localhost:3004/login HTTP/1.1
+content-type: application/json
+
+{
+   "email":"sam223@gmail.com",
+   "password":"sam123"
+}
+
+###
+GET http://localhost:3004/Home HTTP/1.1
+
+###
+POST http://localhost:3004/patientdata HTTP/1.1
+content-type: application/json
+
+{
+   "patientName":"adyuth",
+   "scanType" :"Computer Tomography scans",
+   "region":"hyperdontia"
+}
+
+###
+GET http://localhost:3004/patientdata HTTP/1.1
